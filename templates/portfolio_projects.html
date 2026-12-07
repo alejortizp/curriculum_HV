@@ -2,11 +2,11 @@
 
 {% block title %}{% if lang == 'en' %}AI Projects{% else %}Proyectos de IA{% endif %} - {{ cv.personal.name }}{% endblock %}
 {% block og_title %}{% if lang == 'en' %}AI Projects{% else %}Proyectos de IA{% endif %} | {{ cv.personal.name }}{% endblock %}
-{% block og_description %}{% if lang == 'en' %}Open source projects in GenAI, RAG, intelligent agents and machine learning.{% else %}Proyectos open source de GenAI, RAG, agentes inteligentes y machine learning.{% endif %}{% endblock %}
+{% block og_description %}{% if lang == 'en' %}Client and open source projects in GenAI, RAG, intelligent agents and machine learning.{% else %}Proyectos para clientes y open source de GenAI, RAG, agentes inteligentes y machine learning.{% endif %}{% endblock %}
 {% block og_url %}projects{{ page_suffix }}.html{% endblock %}
 {% block canonical_url %}projects{{ page_suffix }}.html{% endblock %}
 {% block twitter_title %}{% if lang == 'en' %}AI Projects{% else %}Proyectos de IA{% endif %} | {{ cv.personal.name }}{% endblock %}
-{% block twitter_description %}{% if lang == 'en' %}Open source projects in GenAI, RAG, intelligent agents and ML.{% else %}Proyectos open source de GenAI, RAG, agentes inteligentes y ML.{% endif %}{% endblock %}
+{% block twitter_description %}{% if lang == 'en' %}Client and open source projects in GenAI, RAG, intelligent agents and ML.{% else %}Proyectos para clientes y open source de GenAI, RAG, agentes inteligentes y ML.{% endif %}{% endblock %}
 {% block hreflang %}
     <link rel="alternate" hreflang="es" href="{{ cv.personal.portfolio.url }}projects.html"/>
     <link rel="alternate" hreflang="en" href="{{ cv.personal.portfolio.url }}projects_en.html"/>
@@ -35,7 +35,7 @@
                 {% if lang == 'en' %}Project Portfolio{% else %}Portafolio de Proyectos{% endif %}
             </h1>
             <p class="text-text-secondary text-lg max-w-2xl leading-relaxed">
-                {% if lang == 'en' %}Open source projects focused on GenAI, intelligent agents with LangChain, RAG systems and enterprise workflow automation with LLMs.{% else %}Proyectos open source enfocados en GenAI, agentes inteligentes con LangChain, sistemas RAG y automatización de workflows empresariales con LLMs.{% endif %}
+                {% if lang == 'en' %}Client and open source projects focused on GenAI, intelligent agents with LangChain and LangGraph, RAG systems and enterprise workflow automation with LLMs.{% else %}Proyectos para clientes y open source enfocados en GenAI, agentes inteligentes con LangChain y LangGraph, sistemas RAG y automatización de workflows empresariales con LLMs.{% endif %}
             </p>
         </div>
 
@@ -94,10 +94,18 @@
                         </div>
                         <!-- Actions -->
                         <div class="flex items-center gap-4 mt-auto pt-4">
+                            {# url is optional: a client project has no public repo and shows its `label` instead #}
+                            {% if project.url %}
                             <a class="flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-secondary text-white text-sm font-medium hover:bg-surface-secondary-hover transition-colors" href="{{ project.url }}" target="_blank" rel="noopener noreferrer">
                                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
                                 {% if lang == 'en' %}Repository{% else %}Repositorio{% endif %}
                             </a>
+                            {% elif project.label %}
+                            <span class="flex items-center gap-2 text-text-secondary text-sm font-medium">
+                                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">lock</span>
+                                {{ t(project.label) }}
+                            </span>
+                            {% endif %}
                         </div>
                     </div>
                 </div>

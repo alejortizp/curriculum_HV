@@ -67,16 +67,6 @@
             "<strong>Production reference architectures:</strong> Define architectures, estimates and team sizing to take <strong>GenAI, Agentic AI and RAG</strong> solutions to production for enterprise clients (banking, insurance, retail, energy and telco)."
           ]
         },
-        "Freelance": {
-          "es": [
-            "<strong>Despliegue serverless de agentes LLM:</strong> Llevé a producción dos agentes (<strong>LangGraph</strong> + <strong>Azure OpenAI</strong>) sobre <strong>Azure Functions</strong> con procesamiento por colas (poison-queue y deduplicación), persistencia en Table Storage y secretos en <strong>Key Vault</strong> con managed identity.",
-            "<strong>Integraciones y observabilidad:</strong> Webhook de <strong>WhatsApp Cloud API</strong> con verificación HMAC, calendario <strong>Outlook (Microsoft Graph)</strong> con reintentos y rotación de tokens, y alertas en <strong>Application Insights</strong>. Lógica crítica determinista (bloqueo contra doble reserva) y desarrollo TDD con <strong>118 tests</strong>."
-          ],
-          "en": [
-            "<strong>Serverless LLM agent deployment:</strong> Took two agents (<strong>LangGraph</strong> + <strong>Azure OpenAI</strong>) to production on <strong>Azure Functions</strong> with queue-based processing (poison-queue handling and deduplication), Table Storage persistence and <strong>Key Vault</strong> secrets via managed identity.",
-            "<strong>Integrations &amp; observability:</strong> <strong>WhatsApp Cloud API</strong> webhook with HMAC verification, <strong>Outlook (Microsoft Graph)</strong> calendar with retries and token rotation, and <strong>Application Insights</strong> alerting. Deterministic critical logic (locking against double booking) and test-driven development with <strong>118 tests</strong>."
-          ]
-        },
         "Global Hitss": {
           "es": [
             "<strong>Ciclo MLOps completo en Databricks:</strong> Llevé los modelos de los datos a producción: construcción de <strong>data pipelines y ETL</strong> con <strong>Azure Data Factory</strong> y <strong>PySpark</strong> sobre <strong>Delta Lake</strong> gobernado con <strong>Unity Catalog</strong>, orquestación con <strong>Databricks Workflows</strong>, versionado y promoción en <strong>MLflow Model Registry</strong>, y serving por <strong>endpoint</strong> o <strong>batch</strong> según el caso de uso.",
@@ -146,16 +136,6 @@
             "<strong>Production incident portal with RAG agent:</strong> RAG conversational agent (<strong>LangChain</strong>, <strong>Azure OpenAI</strong>) over a <strong>FAISS</strong> vector index serving <strong>10k+ queries/month</strong>.",
             "<strong>Multi-cloud LLM agent platform (SRPA):</strong> Technical design and documentation of a <em>plug-and-play</em> agent platform automating the SDLC, run on <strong>Azure / AWS / GCP</strong> for internal and commercial use.",
             "<strong>Reference architectures:</strong> Define architectures, estimates and team sizing for data and AI solutions (<strong>GenAI, Agentic AI and RAG</strong>) for enterprise clients (banking, insurance, retail, energy and telco)."
-          ]
-        },
-        "Freelance": {
-          "es": [
-            "<strong>Procesamiento serverless por colas:</strong> Llevé a producción dos agentes (<strong>LangGraph</strong> + <strong>Azure OpenAI</strong>) sobre <strong>Azure Functions</strong> con procesamiento por colas (poison-queue y deduplicación), persistencia en <strong>Table Storage</strong> y secretos en <strong>Key Vault</strong> con managed identity.",
-            "<strong>Integraciones y observabilidad:</strong> Webhook de <strong>WhatsApp Cloud API</strong> con verificación HMAC, sincronización con <strong>Outlook (Microsoft Graph)</strong> y alertas en <strong>Application Insights</strong>. Lógica crítica determinista (bloqueo contra doble reserva) y desarrollo TDD con <strong>118 tests</strong>."
-          ],
-          "en": [
-            "<strong>Serverless queue-based processing:</strong> Took two agents (<strong>LangGraph</strong> + <strong>Azure OpenAI</strong>) to production on <strong>Azure Functions</strong> with queue-based processing (poison-queue handling and deduplication), <strong>Table Storage</strong> persistence and <strong>Key Vault</strong> secrets via managed identity.",
-            "<strong>Integrations &amp; observability:</strong> <strong>WhatsApp Cloud API</strong> webhook with HMAC verification, sync with <strong>Outlook (Microsoft Graph)</strong> and <strong>Application Insights</strong> alerting. Deterministic critical logic (locking against double booking) and test-driven development with <strong>118 tests</strong>."
           ]
         },
         "Global Hitss": {
@@ -228,24 +208,6 @@
           "<strong>Incident Portal with RAG agent:</strong> Designed and deployed conversational agent with RAG that reduced support tickets by <strong>40%</strong>, processing <strong>10k+ queries/month</strong> with 85% resolution without escalation. Stack: LangChain, Azure OpenAI, FAISS.",
           "<strong>DevOps &amp; CI/CD:</strong> Apply <strong>DevOps</strong> practices with <strong>CI/CD</strong> pipelines on <strong>GitHub Actions</strong> that automate integration, testing and deployment of AI solutions to production.",
           "<strong>Pre-sales &amp; Solution Architecture:</strong> Build technical estimates, team sizing and reference architectures for <strong>GenAI, Agentic AI and RAG</strong> solutions for enterprise clients (banking, insurance, retail, energy and telco). Lead technical discovery with stakeholders and position the proprietary agent portfolio in commercial technical proposals."
-        ]
-      }
-    },
-    {
-      "current": false,
-      "langs": ["es", "en"],
-      "title": {"es": "AI Engineer Freelance — Clínica Odontológica", "en": "Freelance AI Engineer — Dental Clinic"},
-      "company": "Freelance",
-      "start": "2026-07", "end": "2026-08",
-      "date": {"es": "Jul – Ago 2026", "en": "Jul – Aug 2026"},
-      "items": {
-        "es": [
-          "<strong>Agentes IA sobre WhatsApp:</strong> Diseñé y desarrollé como único ingeniero dos agentes con <strong>LangGraph</strong> + <strong>Azure OpenAI</strong>: agendamiento de citas sincronizado con <strong>Outlook (Microsoft Graph)</strong>, con clasificación de intención por LLM y escalamiento de casos complejos; y recordatorios por categoría clínica con aprobación humana (<em>human-in-the-loop</em>).",
-          "<strong>Guardrails deterministas y despliegue serverless:</strong> El LLM solo interpreta; la reserva la ejecuta código determinista con bloqueo que evita la doble reserva. Desplegado en <strong>Azure Functions</strong> (colas con poison-queue y deduplicación), Table Storage, <strong>Key Vault</strong> con managed identity y alertas en Application Insights; webhook de <strong>WhatsApp Cloud API</strong> con verificación HMAC. Desarrollo TDD con <strong>118 tests</strong>."
-        ],
-        "en": [
-          "<strong>WhatsApp AI Agents:</strong> Designed and built, as sole engineer, two agents with <strong>LangGraph</strong> + <strong>Azure OpenAI</strong>: appointment scheduling synced with <strong>Outlook (Microsoft Graph)</strong>, with LLM intent classification and escalation of complex cases; and clinical-category reminders with <em>human-in-the-loop</em> approval.",
-          "<strong>Deterministic guardrails &amp; serverless deployment:</strong> The LLM only interprets; booking is executed by deterministic code with locking to prevent double booking. Deployed on <strong>Azure Functions</strong> (queues with poison-queue handling and deduplication), Table Storage, <strong>Key Vault</strong> with managed identity and Application Insights alerts; <strong>WhatsApp Cloud API</strong> webhook with HMAC verification. Test-driven development with <strong>118 tests</strong>."
         ]
       }
     },
@@ -341,6 +303,18 @@
   ],
 
   "projects": [
+    {
+      "emoji": "🦷",
+      "title": {"es": "Agentes IA de WhatsApp para una Clínica Odontológica", "en": "WhatsApp AI Agents for a Dental Clinic"},
+      "label": {"es": "Proyecto independiente para cliente (2026)", "en": "Independent client project (2026)"},
+      "categories": ["agents"],
+      "icon": "dentistry",
+      "description": {
+        "es": "Diseñé y desarrollé como único ingeniero dos agentes con <strong>LangGraph</strong> + <strong>Azure OpenAI</strong>: agendamiento de citas sincronizado con <strong>Outlook (Microsoft Graph)</strong> y recordatorios con aprobación humana (<em>human-in-the-loop</em>). El LLM solo interpreta; la reserva la ejecuta código determinista con bloqueo que evita la doble reserva. Desplegado en <strong>Azure Functions</strong> con colas, <strong>Key Vault</strong> y Application Insights; webhook de <strong>WhatsApp Cloud API</strong> con verificación HMAC. TDD con <strong>118 tests</strong>.",
+        "en": "Designed and built, as sole engineer, two agents with <strong>LangGraph</strong> + <strong>Azure OpenAI</strong>: appointment scheduling synced with <strong>Outlook (Microsoft Graph)</strong> and reminders with <em>human-in-the-loop</em> approval. The LLM only interprets; booking is executed by deterministic code with locking to prevent double booking. Deployed on <strong>Azure Functions</strong> with queues, <strong>Key Vault</strong> and Application Insights; <strong>WhatsApp Cloud API</strong> webhook with HMAC verification. Test-driven development with <strong>118 tests</strong>."
+      },
+      "stack": "LangGraph, Azure OpenAI, Azure Functions, WhatsApp Cloud API, Microsoft Graph, Key Vault, Table Storage, Application Insights"
+    },
     {
       "emoji": "\ud83c\udfe6",
       "title": {"es": "Asistente RAG con Web Scraping y Evaluaci\u00f3n RAGAS", "en": "RAG Assistant with Web Scraping and RAGAS Evaluation"},

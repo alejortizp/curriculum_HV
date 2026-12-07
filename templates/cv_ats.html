@@ -109,7 +109,7 @@
 <div class="entry">
     <div class="entry-head">
         <h3>{{ t(proj.title) | ats }}</h3>
-        <p><a href="{{ proj.url }}">{{ bare(proj.url) }}</a></p>
+        {% if proj.url %}<p><a href="{{ proj.url }}">{{ bare(proj.url) }}</a></p>{% elif proj.label %}<p>{{ t(proj.label) | ats }}</p>{% endif %}
     </div>
     <p>{{ t(proj.description) | ats }}</p>
     <p>{% if es %}Tecnologías{% else %}Technologies{% endif %}: {{ proj.stack }}</p>

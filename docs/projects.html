@@ -14,7 +14,7 @@
     <meta name="author" content="Alejandro Ortiz Perdomo"/>
     <!-- Open Graph -->
     <meta property="og:title" content="Proyectos de IA | Alejandro Ortiz Perdomo"/>
-    <meta property="og:description" content="Proyectos open source de GenAI, RAG, agentes inteligentes y machine learning."/>
+    <meta property="og:description" content="Proyectos para clientes y open source de GenAI, RAG, agentes inteligentes y machine learning."/>
     <meta property="og:image" content="https://alejortizp.github.io/curriculum_HV/profile.jpg"/>
     <meta property="og:image:width" content="450"/>
     <meta property="og:image:height" content="450"/>
@@ -26,7 +26,7 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary"/>
     <meta name="twitter:title" content="Proyectos de IA | Alejandro Ortiz Perdomo"/>
-    <meta name="twitter:description" content="Proyectos open source de GenAI, RAG, agentes inteligentes y ML."/>
+    <meta name="twitter:description" content="Proyectos para clientes y open source de GenAI, RAG, agentes inteligentes y ML."/>
     <meta name="twitter:image" content="https://alejortizp.github.io/curriculum_HV/profile.jpg"/>
     <!-- Canonical & hreflang -->
     <link rel="canonical" href="https://alejortizp.github.io/curriculum_HV/projects.html"/>
@@ -144,7 +144,7 @@
                 Portafolio de Proyectos
             </h1>
             <p class="text-text-secondary text-lg max-w-2xl leading-relaxed">
-                Proyectos open source enfocados en GenAI, agentes inteligentes con LangChain, sistemas RAG y automatización de workflows empresariales con LLMs.
+                Proyectos para clientes y open source enfocados en GenAI, agentes inteligentes con LangChain y LangGraph, sistemas RAG y automatización de workflows empresariales con LLMs.
             </p>
         </div>
 
@@ -181,10 +181,64 @@
             
             
             
-            <article class="@container" data-categories="genai-rag">
+            <article class="@container" data-categories="agents">
                 <div class="group flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start bg-surface-dark border border-surface-secondary hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,0,0,0.3)] hover:-translate-y-1 overflow-hidden">
                     <!-- Icon placeholder -->
                     <div class="w-full @xl:w-[320px] shrink-0 aspect-video @xl:aspect-auto bg-center bg-no-repeat bg-cover relative overflow-hidden bg-gradient-to-br from-purple-900 to-blue-900 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-white text-7xl opacity-30" aria-hidden="true">dentistry</span>
+                        <div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors"></div>
+                    </div>
+                    <!-- Content -->
+                    <div class="flex flex-col flex-1 p-6 gap-3">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <div class="flex items-center gap-2 mb-1">
+                                    <span class="text-primary text-xs font-bold uppercase tracking-wider"><span aria-hidden="true">🦷</span> Agentes IA de WhatsApp para una Clínica Odontológica</span>
+                                </div>
+                                <h3 class="text-white text-xl font-bold leading-tight group-hover:text-primary transition-colors">Agentes IA de WhatsApp para una Clínica Odontológica</h3>
+                            </div>
+                        </div>
+                        <p class="text-text-secondary text-base font-normal leading-relaxed">
+                            Diseñé y desarrollé como único ingeniero dos agentes con LangGraph + Azure OpenAI: agendamiento de citas sincronizado con Outlook (Microsoft Graph) y recordatorios con aprobación humana (human-in-the-loop). El LLM solo interpreta; la reserva la ejecuta código determinista con bloqueo que evita la doble reserva. Desplegado en Azure Functions con colas, Key Vault y Application Insights; webhook de WhatsApp Cloud API con verificación HMAC. TDD con 118 tests.
+                        </p>
+                        <!-- Tech Stack -->
+                        <div class="flex flex-wrap gap-2 mt-1">
+                            
+                            <span class="px-2 py-1 rounded-md bg-surface-secondary text-xs font-medium text-gray-300">LangGraph</span>
+                            
+                            <span class="px-2 py-1 rounded-md bg-surface-secondary text-xs font-medium text-gray-300">Azure OpenAI</span>
+                            
+                            <span class="px-2 py-1 rounded-md bg-surface-secondary text-xs font-medium text-gray-300">Azure Functions</span>
+                            
+                            <span class="px-2 py-1 rounded-md bg-surface-secondary text-xs font-medium text-gray-300">WhatsApp Cloud API</span>
+                            
+                            <span class="px-2 py-1 rounded-md bg-surface-secondary text-xs font-medium text-gray-300">Microsoft Graph</span>
+                            
+                            <span class="px-2 py-1 rounded-md bg-surface-secondary text-xs font-medium text-gray-300">Key Vault</span>
+                            
+                            <span class="px-2 py-1 rounded-md bg-surface-secondary text-xs font-medium text-gray-300">Table Storage</span>
+                            
+                            <span class="px-2 py-1 rounded-md bg-surface-secondary text-xs font-medium text-gray-300">Application Insights</span>
+                            
+                        </div>
+                        <!-- Actions -->
+                        <div class="flex items-center gap-4 mt-auto pt-4">
+                            
+                            
+                            <span class="flex items-center gap-2 text-text-secondary text-sm font-medium">
+                                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">lock</span>
+                                Proyecto independiente para cliente (2026)
+                            </span>
+                            
+                        </div>
+                    </div>
+                </div>
+            </article>
+            
+            <article class="@container" data-categories="genai-rag">
+                <div class="group flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start bg-surface-dark border border-surface-secondary hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,0,0,0.3)] hover:-translate-y-1 overflow-hidden">
+                    <!-- Icon placeholder -->
+                    <div class="w-full @xl:w-[320px] shrink-0 aspect-video @xl:aspect-auto bg-center bg-no-repeat bg-cover relative overflow-hidden bg-gradient-to-br from-green-900 to-teal-900 flex items-center justify-center">
                         <span class="material-symbols-outlined text-white text-7xl opacity-30" aria-hidden="true">account_balance</span>
                         <div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors"></div>
                     </div>
@@ -221,10 +275,13 @@
                         </div>
                         <!-- Actions -->
                         <div class="flex items-center gap-4 mt-auto pt-4">
+                            
+                            
                             <a class="flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-secondary text-white text-sm font-medium hover:bg-surface-secondary-hover transition-colors" href="https://github.com/alejortizp/rag-banco" target="_blank" rel="noopener noreferrer">
                                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
                                 Repositorio
                             </a>
+                            
                         </div>
                     </div>
                 </div>
@@ -233,7 +290,7 @@
             <article class="@container" data-categories="agents">
                 <div class="group flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start bg-surface-dark border border-surface-secondary hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,0,0,0.3)] hover:-translate-y-1 overflow-hidden">
                     <!-- Icon placeholder -->
-                    <div class="w-full @xl:w-[320px] shrink-0 aspect-video @xl:aspect-auto bg-center bg-no-repeat bg-cover relative overflow-hidden bg-gradient-to-br from-green-900 to-teal-900 flex items-center justify-center">
+                    <div class="w-full @xl:w-[320px] shrink-0 aspect-video @xl:aspect-auto bg-center bg-no-repeat bg-cover relative overflow-hidden bg-gradient-to-br from-orange-900 to-red-900 flex items-center justify-center">
                         <span class="material-symbols-outlined text-white text-7xl opacity-30" aria-hidden="true">mail</span>
                         <div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors"></div>
                     </div>
@@ -266,10 +323,13 @@
                         </div>
                         <!-- Actions -->
                         <div class="flex items-center gap-4 mt-auto pt-4">
+                            
+                            
                             <a class="flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-secondary text-white text-sm font-medium hover:bg-surface-secondary-hover transition-colors" href="https://github.com/alejortizp/email-agent" target="_blank" rel="noopener noreferrer">
                                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
                                 Repositorio
                             </a>
+                            
                         </div>
                     </div>
                 </div>
@@ -278,7 +338,7 @@
             <article class="@container" data-categories="agents">
                 <div class="group flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start bg-surface-dark border border-surface-secondary hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,0,0,0.3)] hover:-translate-y-1 overflow-hidden">
                     <!-- Icon placeholder -->
-                    <div class="w-full @xl:w-[320px] shrink-0 aspect-video @xl:aspect-auto bg-center bg-no-repeat bg-cover relative overflow-hidden bg-gradient-to-br from-orange-900 to-red-900 flex items-center justify-center">
+                    <div class="w-full @xl:w-[320px] shrink-0 aspect-video @xl:aspect-auto bg-center bg-no-repeat bg-cover relative overflow-hidden bg-gradient-to-br from-cyan-900 to-indigo-900 flex items-center justify-center">
                         <span class="material-symbols-outlined text-white text-7xl opacity-30" aria-hidden="true">database</span>
                         <div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors"></div>
                     </div>
@@ -311,10 +371,13 @@
                         </div>
                         <!-- Actions -->
                         <div class="flex items-center gap-4 mt-auto pt-4">
+                            
+                            
                             <a class="flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-secondary text-white text-sm font-medium hover:bg-surface-secondary-hover transition-colors" href="https://github.com/alejortizp/nl-to-code" target="_blank" rel="noopener noreferrer">
                                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
                                 Repositorio
                             </a>
+                            
                         </div>
                     </div>
                 </div>
@@ -323,7 +386,7 @@
             <article class="@container" data-categories="classic-ml">
                 <div class="group flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start bg-surface-dark border border-surface-secondary hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,0,0,0.3)] hover:-translate-y-1 overflow-hidden">
                     <!-- Icon placeholder -->
-                    <div class="w-full @xl:w-[320px] shrink-0 aspect-video @xl:aspect-auto bg-center bg-no-repeat bg-cover relative overflow-hidden bg-gradient-to-br from-cyan-900 to-indigo-900 flex items-center justify-center">
+                    <div class="w-full @xl:w-[320px] shrink-0 aspect-video @xl:aspect-auto bg-center bg-no-repeat bg-cover relative overflow-hidden bg-gradient-to-br from-purple-900 to-blue-900 flex items-center justify-center">
                         <span class="material-symbols-outlined text-white text-7xl opacity-30" aria-hidden="true">analytics</span>
                         <div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors"></div>
                     </div>
@@ -358,10 +421,13 @@
                         </div>
                         <!-- Actions -->
                         <div class="flex items-center gap-4 mt-auto pt-4">
+                            
+                            
                             <a class="flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-secondary text-white text-sm font-medium hover:bg-surface-secondary-hover transition-colors" href="https://github.com/alejortizp/MLOps-Pipeline-" target="_blank" rel="noopener noreferrer">
                                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
                                 Repositorio
                             </a>
+                            
                         </div>
                     </div>
                 </div>
@@ -370,7 +436,7 @@
             <article class="@container" data-categories="classic-ml">
                 <div class="group flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start bg-surface-dark border border-surface-secondary hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,0,0,0.3)] hover:-translate-y-1 overflow-hidden">
                     <!-- Icon placeholder -->
-                    <div class="w-full @xl:w-[320px] shrink-0 aspect-video @xl:aspect-auto bg-center bg-no-repeat bg-cover relative overflow-hidden bg-gradient-to-br from-purple-900 to-blue-900 flex items-center justify-center">
+                    <div class="w-full @xl:w-[320px] shrink-0 aspect-video @xl:aspect-auto bg-center bg-no-repeat bg-cover relative overflow-hidden bg-gradient-to-br from-green-900 to-teal-900 flex items-center justify-center">
                         <span class="material-symbols-outlined text-white text-7xl opacity-30" aria-hidden="true">model_training</span>
                         <div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors"></div>
                     </div>
@@ -407,10 +473,13 @@
                         </div>
                         <!-- Actions -->
                         <div class="flex items-center gap-4 mt-auto pt-4">
+                            
+                            
                             <a class="flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-secondary text-white text-sm font-medium hover:bg-surface-secondary-hover transition-colors" href="https://github.com/alejortizp/mlops-text-classification" target="_blank" rel="noopener noreferrer">
                                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
                                 Repositorio
                             </a>
+                            
                         </div>
                     </div>
                 </div>

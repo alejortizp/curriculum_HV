@@ -164,25 +164,6 @@
                     
                     <div class="item-no-break mb-5">
                         <div class="flex justify-between items-baseline">
-                            <h4 class="font-bold text-gray-900 text-base">AI Engineer Freelance — Clínica Odontológica</h4>
-                            
-                            <span class="text-xs text-gray-500 italic">Jul – Ago 2026</span>
-                            
-                        </div>
-                        <div class="text-sm font-semibold text-blue-700 mb-2">Freelance</div>
-                        <ul class="list-disc list-outside ml-4 text-sm text-gray-700 space-y-1.5 leading-snug">
-                            
-                            <li><strong>Despliegue serverless de agentes LLM:</strong> Llevé a producción dos agentes (<strong>LangGraph</strong> + <strong>Azure OpenAI</strong>) sobre <strong>Azure Functions</strong> con procesamiento por colas (poison-queue y deduplicación), persistencia en Table Storage y secretos en <strong>Key Vault</strong> con managed identity.</li>
-                            
-                            <li><strong>Integraciones y observabilidad:</strong> Webhook de <strong>WhatsApp Cloud API</strong> con verificación HMAC, calendario <strong>Outlook (Microsoft Graph)</strong> con reintentos y rotación de tokens, y alertas en <strong>Application Insights</strong>. Lógica crítica determinista (bloqueo contra doble reserva) y desarrollo TDD con <strong>118 tests</strong>.</li>
-                            
-                        </ul>
-                    </div>
-                    
-                    
-                    
-                    <div class="item-no-break mb-5">
-                        <div class="flex justify-between items-baseline">
                             <h4 class="font-bold text-gray-900 text-base">Machine Learning Engineer</h4>
                             
                             <span class="text-xs text-gray-500 italic">Sep 2023 – Jun 2025</span>
@@ -283,14 +264,29 @@
 
                 <!-- Projects -->
                 <section>
-                    <h3 class="text-lg font-bold text-gray-900 border-b border-gray-300 pb-1 mb-4 uppercase tracking-wider">Proyectos Open Source</h3>
+                    <h3 class="text-lg font-bold text-gray-900 border-b border-gray-300 pb-1 mb-4 uppercase tracking-wider">Proyectos</h3>
+                    
+                    <div class="mb-4 item-no-break">
+                        <div class="flex items-baseline gap-2 mb-1">
+                            <h4 class="font-bold text-gray-900 text-sm"><span aria-hidden="true">🦷</span> Agentes IA de WhatsApp para una Clínica Odontológica</h4>
+                            
+                            
+                        </div>
+                        <p class="text-xs text-blue-700 mb-1">Proyecto independiente para cliente (2026)</p>
+                        <p class="text-xs text-gray-700 leading-snug mb-1">Diseñé y desarrollé como único ingeniero dos agentes con <strong>LangGraph</strong> + <strong>Azure OpenAI</strong>: agendamiento de citas sincronizado con <strong>Outlook (Microsoft Graph)</strong> y recordatorios con aprobación humana (<em>human-in-the-loop</em>). El LLM solo interpreta; la reserva la ejecuta código determinista con bloqueo que evita la doble reserva. Desplegado en <strong>Azure Functions</strong> con colas, <strong>Key Vault</strong> y Application Insights; webhook de <strong>WhatsApp Cloud API</strong> con verificación HMAC. TDD con <strong>118 tests</strong>.</p>
+                        <p class="text-xs text-gray-500"><strong>Stack:</strong> LangGraph, Azure OpenAI, Azure Functions, WhatsApp Cloud API, Microsoft Graph, Key Vault, Table Storage, Application Insights</p>
+                    </div>
                     
                     <div class="mb-4 item-no-break">
                         <div class="flex items-baseline gap-2 mb-1">
                             <h4 class="font-bold text-gray-900 text-sm"><span aria-hidden="true">🏦</span> Asistente RAG con Web Scraping y Evaluación RAGAS</h4>
+                            
+                            
                             <span class="text-gray-300 text-xs" aria-hidden="true">&mdash;</span>
                             <a href="https://github.com/alejortizp/rag-banco" target="_blank" rel="noopener noreferrer" class="text-xs text-blue-600 hover:underline">github.com/alejortizp/rag-banco</a>
+                            
                         </div>
+                        
                         <p class="text-xs text-gray-700 leading-snug mb-1">Asistente conversacional sobre el sitio público de un banco: crawler que respeta robots.txt, indexación en <strong>Qdrant</strong>, reranking con cross-encoder y memoria por sesión. Evaluado con <strong>RAGAS</strong> (50 preguntas, juez LLM independiente): faithfulness <strong>0.87</strong>; el reranker mejoró context utilization en <strong>+8 pts</strong> (A/B).</p>
                         <p class="text-xs text-gray-500"><strong>Stack:</strong> Qdrant, Sentence-Transformers, Cross-Encoder, Groq Llama 3.1, RAGAS, Streamlit, Docker</p>
                     </div>
@@ -298,9 +294,13 @@
                     <div class="mb-4 item-no-break">
                         <div class="flex items-baseline gap-2 mb-1">
                             <h4 class="font-bold text-gray-900 text-sm"><span aria-hidden="true">🤖</span> Agente Email con LangChain</h4>
+                            
+                            
                             <span class="text-gray-300 text-xs" aria-hidden="true">&mdash;</span>
                             <a href="https://github.com/alejortizp/email-agent" target="_blank" rel="noopener noreferrer" class="text-xs text-blue-600 hover:underline">github.com/alejortizp/email-agent</a>
+                            
                         </div>
+                        
                         <p class="text-xs text-gray-700 leading-snug mb-1">Agente inteligente que consulta emails vía IMAP, clasifica con LLM y genera respuestas contextuales automáticas. Reduce tiempo de respuesta en <strong>80%</strong>.</p>
                         <p class="text-xs text-gray-500"><strong>Stack:</strong> LangChain, Azure OpenAI, IMAP, Python, Prompt Engineering</p>
                     </div>
@@ -308,9 +308,13 @@
                     <div class="mb-4 item-no-break">
                         <div class="flex items-baseline gap-2 mb-1">
                             <h4 class="font-bold text-gray-900 text-sm"><span aria-hidden="true">💬</span> NL-to-SQL/Pandas Agent</h4>
+                            
+                            
                             <span class="text-gray-300 text-xs" aria-hidden="true">&mdash;</span>
                             <a href="https://github.com/alejortizp/nl-to-code" target="_blank" rel="noopener noreferrer" class="text-xs text-blue-600 hover:underline">github.com/alejortizp/nl-to-code</a>
+                            
                         </div>
+                        
                         <p class="text-xs text-gray-700 leading-snug mb-1">Agente que traduce lenguaje natural a queries SQL y operaciones Pandas. Incluye validación de código, ejecución segura en sandbox y visualización automática de resultados.</p>
                         <p class="text-xs text-gray-500"><strong>Stack:</strong> LangChain, SQL, Pandas, Code Interpreter, ReAct Pattern</p>
                     </div>
